@@ -1,4 +1,4 @@
-#import "FlutterPlugin.h"
+#import "FlutterSystemProxyPlugin.h"
 #if __has_include(<flutter_system_proxy/flutter_system_proxy-Swift.h>)
 #import <flutter_system_proxy/flutter_system_proxy-Swift.h>
 #else
@@ -10,6 +10,6 @@
 
 @implementation FlutterProxyPlugin
 + (void)registerWithRegistrar:(NSObject<FlutterPluginRegistrar>*)registrar {
-  [SwiftFlutterPlugin registerWithRegistrar:registrar];
+  [SwiftFlutterProxyPlugin registerWithRegistrar:registrar];
 }
 @end

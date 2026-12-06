@@ -110,7 +110,7 @@ public class SwiftFlutterProxyPlugin: NSObject, FlutterPlugin {
                 }
             }
                 CFRunLoopStop(CFRunLoopGetCurrent());
-            }, &context).takeUnretainedValue()
+            }, &context)
             let runLoop = CFRunLoopGetCurrent();
             CFRunLoopAddSource(runLoop, runLoopSource, CFRunLoopMode.defaultMode);
             CFRunLoopRun();
